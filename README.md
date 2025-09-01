@@ -26,14 +26,15 @@ The project demonstrates **end-to-end automation** with a focus on:
 
 ---
 
-## 🚀 Features
+## 🚀 Features  
 
-✅ **Smart Intake & Classification** – AI sorts tickets into Billing, Technical, Sales, or General.
-✅ **AI-Generated Draft Replies** – Fast, professional responses with confidence scoring.
-✅ **Automated Workflow Routing** – Log tickets, notify Slack, escalate high-priority cases.
-✅ **Knowledge Base Integration** – Pull answers from Notion/Airtable FAQ entries.
-✅ **Reporting & Dashboards** – Daily summaries via Google Sheets + Data Studio.
-✅ **Security & Scalability** – Role-based access, audit logs, API-first design.
+- ✅ **Smart Intake & Classification** – AI sorts tickets into Billing, Technical, Sales, or General.  
+- ✅ **AI-Generated Draft Replies** – Fast, professional responses with confidence scoring.  
+- ✅ **Automated Workflow Routing** – Log tickets, notify Slack, escalate high-priority cases.  
+- ✅ **Knowledge Base Integration** – Pull answers from Notion/Airtable FAQ entries.  
+- ✅ **Reporting & Dashboards** – Daily summaries via Google Sheets + Data Studio.  
+- ✅ **Security & Scalability** – Role-based access, audit logs, API-first design.  
+
 
 ---
 
